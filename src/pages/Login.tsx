@@ -89,7 +89,7 @@ export const Login = () => {
                   required
                 />
                 <div className={styles.forgotActions}>
-                  <Button type="button" variant="outline" onClick={() => setIsForgotModalOpen(false)}>Cancel</Button>
+                  <Button type="button" variant="secondary" onClick={() => setIsForgotModalOpen(false)}>Cancel</Button>
                   <Button type="submit">Send Link</Button>
                 </div>
               </form>
